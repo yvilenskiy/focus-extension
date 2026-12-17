@@ -35,6 +35,8 @@ Extension adds redirects:
 
 ## YouTube
 
+Videos stay visible on channel pages and all their tabs, including Videos, Shorts and Live.
+
 Extension hides:
 
 - Video and shorts feed

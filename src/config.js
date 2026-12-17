@@ -215,7 +215,8 @@
           !INSTAGRAM_ROUTES.has(path.slice(1).toLowerCase());
       }
       if (onHost("youtube.com")) {
-        return /^\/(?:@[^/]+|channel\/UC[a-zA-Z0-9_-]{22}|(?:c|user)\/[^/]+)$/.test(path);
+        // A channel's tabs share the same video grid as the discovery feed.
+        return /^\/(?:@[^/]+|channel\/UC[a-zA-Z0-9_-]{22}|(?:c|user)\/[^/]+)(?:\/|$)/.test(path);
       }
       return false;
     } catch {
